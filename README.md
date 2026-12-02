@@ -79,7 +79,7 @@ These details help identify the source and type of the reported exception.
 
 ## Evidence
 
-Crashlytics screenshots are available in the `app/src/main/java/com/example/crashlyticsdemo/evidence/` directory.
+Crashlytics screenshots are available in the `evidence/` directory.
 
 They demonstrate:
 - Fatal crash report
