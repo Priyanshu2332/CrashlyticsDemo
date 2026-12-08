@@ -1,4 +1,3 @@
-
 name: Android CI Pipeline
 
 on:
@@ -34,5 +33,14 @@ jobs:
       - name: Give Gradle permission
         run: chmod +x gradlew
 
+      - name: Run Unit Tests
+        run: ./gradlew testDebugUnitTest
+
       - name: Build Android APK
         run: ./gradlew :app:assembleDebug
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CrashlyticsDemo-Debug-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
